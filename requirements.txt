@@ -1,0 +1,17 @@
+# Core Data Science & Machine Learning
+numpy
+pandas
+matplotlib
+scikit-learn
+scipy
+
+# Jupyter Notebook
+jupyter
+ipykernel
+
+# Deep Learning & Image Processing 
+pillow
+tensorflow
+
+# Opsional: Antarmuka uji prediksi lokal
+gradio
